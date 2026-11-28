@@ -1,0 +1,5 @@
+# 깃허브에는 노트 페이지(docs/)만 올린다
+/*
+!/docs/
+!/.gitignore
+.DS_Store

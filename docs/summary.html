@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>요약 · MRI 물리 공부 노트</title>
+<meta name="description" content="요약 내가 정리한 자화율 (11/26) 내가 정리한 자화율 (11/26) 직접 정리한 글을, 다듬은 내용을 반영해 다시 쓴 버전이에요. 아래 표에 무엇을 고쳤는지 따로 모았어요. 1. 짝지은 전자 같은 오비탈에 들어간 짝 두 개는 스핀이 반드시 서로 반대(↑↓) 다. ">
+<meta property="og:title" content="요약 · MRI 물리 공부 노트">
+<meta property="og:description" content="요약 내가 정리한 자화율 (11/26) 내가 정리한 자화율 (11/26) 직접 정리한 글을, 다듬은 내용을 반영해 다시 쓴 버전이에요. 아래 표에 무엇을 고쳤는지 따로 모았어요. 1. 짝지은 전자 같은 오비탈에 들어간 짝 두 개는 스핀이 반드시 서로 반대(↑↓) 다. ">
+<meta property="og:type" content="article">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/common.js"></script>
+</head>
+<body>
+<main>
+<header class="top site">
+<a class="home" href="./">MRI 물리 공부 노트</a>
+<p class="sub">요약</p>
+</header>
+
+<nav class="tabbar" aria-label="장 묶음"><a href="./">시작</a><a href="basics.html">기초 1–4</a><a href="signal.html">신호 만들기 5–9</a><a href="phase-position.html">위상·위치 10–13</a><a href="susceptibility-contrast.html">자화율·혈액·대비 14–25</a><a href="summary.html" aria-current="page">요약</a><a href="review.html">정리</a></nav>
+<section class="tabpane" id="tab-sum">
+<nav class="mini" aria-label="이 탭의 목차"><b>요약</b><ol><li><a href="#s1">내가 정리한 자화율 (11/26)</a></li></ol></nav>
+<h2 id="s1">내가 정리한 자화율 (11/26)</h2>
+<p>직접 정리한 글을, 다듬은 내용을 반영해 다시 쓴 버전이에요. 아래 표에 무엇을 고쳤는지 따로 모았어요.</p>
+
+<h3>1. 짝지은 전자</h3>
+<ul>
+<li>같은 오비탈에 들어간 짝 두 개는 <b>스핀이 반드시 서로 반대(↑↓)</b>다. 파울리 원리: 같은 오비탈에 같은 스핀은 <b>아예 금지</b>(에너지 문제가 아님).</li>
+<li>그래서 짝의 <b>스핀 자석은 항상 0</b>. B₀ 안에서도 둘 다 ↑가 될 수 없다.</li>
+<li>짝 두 개의 <b>궤도 흐름은 똑같다</b>(같은 오비탈). B₀가 없을 때 궤도 흐름이 0인 이유는 짝끼리 반대로 돌아서가 아니라, <b>오비탈 하나 안에 + 방향 몫과 − 방향 몫이 같은 양으로 섞여 있어서</b>다.</li>
+</ul>
+
+<h3>2. 홀전자와 B₀, 그리고 열</h3>
+<ul>
+<li>홀전자는 스핀 자석이 짝 없이 남아 있다. B₀가 없으면 방향이 무작위라 합이 0이다.</li>
+<li>B₀ 안에서는 <b>N극이 B₀ 쪽(↑)</b>인 상태가 더 안정하다. 기준은 자전축이 아니라 <b>N극</b>이다. 전자는 음전하라 N극이 자전축의 반대쪽이어서, ↑ 상태에서 자전축은 B₀ 반대를 향한다.</li>
+<li>축이 스르륵 도는 게 아니라 <b>↑, ↓ 두 상태 사이를 딱딱 뒤집힌다.</b> 열 충돌이 뒤집어 주는데, ↓→↑(에너지 내놓기)가 ↑→↓(ΔE 받기)보다 조금 쉬워서 <b>↑가 여분만큼만</b> 더 많다(체온, 1.5 T에서 약 0.3%).</li>
+<li>↑와 ↓는 짝지어 지워지고, <b>여분(↑ − ↓)</b>만 B₀를 세게 한다.</li>
+<li>차가울수록 여분이 커진다. 충돌이 아예 없으면 정렬도 못 하고, <b>충돌이 있되 약할 때</b> 거의 전부 ↑가 된다.</li>
+<li>오비탈 그림의 ↑는 표기 약속일 뿐 B₀ 방향이 아니다.</li>
+</ul>
+
+<h3>3. 자화율의 부호</h3>
+<ul>
+<li>자화율 = 물질이 B₀를 조금 세게(+) 하거나 약하게(−) 하는 정도. 물은 −9 ppm.</li>
+<li>최종 부호가 +면 <b>상자성 물질</b>, −면 <b>반자성 물질</b>.</li>
+</ul>
+
+<h3>4. 궤도 흐름과 스핀은 별개</h3>
+<ul>
+<li>전자가 핵 둘레를 도는 방향(궤도 흐름)과 스핀축 방향은 <b>관계없다.</b> 지구의 자전·공전처럼 같은 방향으로 묶여 있는 게 아니다.</li>
+<li>그래서 <b>궤도 흐름 → 반자성</b>, <b>스핀 → 상자성</b>을 따로 계산해서 더한다.</li>
+<li>전선 고리 자석과 궤도 자석은 같은 종류("전하가 빙 돌면 자석")이고, 스핀만 다른 종류다.</li>
+</ul>
+
+<h3>5. 패러데이와 렌츠</h3>
+<ul>
+<li><b>패러데이</b>: 고리를 뚫는 자기장이 <b>변하는 동안</b>, 고리를 따라 전하를 떠미는 힘(건전지 같은 힘)이 생긴다. 짝지은 전자, 홀전자, 전선 속 전자 <b>모두</b>에게 해당된다. 자석끼리 밀고 당기는 힘이 아니다.</li>
+<li><b>렌츠</b>: 그 전류가 만드는 자석은 <b>변화를 방해하는 방향</b>이다.</li>
+<li>둘 다 <b>완전히 확립된 법칙</b>이다. 패러데이는 실험으로 확인된 기본 법칙(더 아래로 설명하지 않는 출발점)이고, 렌츠는 패러데이 + 에너지 보존에서 따라 나온다(돕는 방향이면 공짜 에너지가 생겨 불가능).</li>
+</ul>
+
+<h3>6. 반자성: 모든 전자</h3>
+<ul>
+<li>B₀가 켜지는 동안 패러데이가 오비탈 안 흐름을 한 방향으로 떠민다. 아무도 거꾸로 돌지 않고, + 몫과 − 몫이 <b>100 : 100 → 101 : 99</b>로 살짝 기운다.</li>
+<li>그 차이가 만드는 자석은 렌츠대로 <b>B₀ 반대</b>다. 이게 반자성이다.</li>
+<li>원자 안 흐름에는 <b>저항이 없어서</b>, 만들어진 기울어짐이 B₀ 안에 있는 동안 <b>계속 남는다.</b> MRI 밖으로 나오면 반대로 떠밀려 0이 된다.</li>
+</ul>
+
+<h3>7. 누가 이기나</h3>
+<ul>
+<li>일정한 B₀ 안에서는 두 효과가 <b>동시에</b> 있다. 모든 전자의 궤도 흐름이 반자성(−)을, 홀전자 스핀의 여분이 상자성(+)을 만든다.</li>
+<li>홀전자도 궤도 흐름 때문에 반자성 몫을 보탠다. 하지만 <b>스핀의 상자성이 훨씬 세서</b>, 홀전자가 있으면 보통 상자성이 이긴다.</li>
+<li>홀전자 없음 → −: 물, 지방, 대부분 조직, 옥시헤모글로빈</li>
+<li>홀전자 있음 → +: O₂, 가돌리늄, 디옥시헤모글로빈, 메트헤모글로빈</li>
+</ul>
+
+<h3>다듬은 곳</h3>
+<div class="tw"><table>
+<tr><th>내가 쓴 표현</th><th>다듬은 것</th></tr>
+<tr><td>짝지은 전자는 궤도 흐름도 대충 반대로 돈다</td><td>짝은 같은 궤도. 흐름 0은 오비탈 하나 안에 + 몫과 − 몫이 같아서</td></tr>
+<tr><td>파울리: 반대 스핀이 안정해서 짝을 짓는다</td><td>같은 오비탈 같은 스핀은 아예 금지. 에너지 이야기는 훈트 규칙</td></tr>
+<tr><td>스핀축이 바뀌면서 N극이 B₀를 향하도록 정렬</td><td>↑, ↓ 두 상태 사이를 열 충돌로 뒤집히고, ↑가 살짝 많은 채로 균형</td></tr>
+<tr><td>자기장이 변화하게 되면 궤도 자석이 생긴다</td><td>켜지는 동안 생기고, B₀가 일정해도 계속 남는다 (저항 없음)</td></tr>
+<tr><td>짝지은 전자와 홀전자 사이의 균형</td><td>반자성 효과(모든 전자)와 상자성 효과(홀전자 스핀) 사이의 균형</td></tr>
+<tr><td>패러데이·렌츠는 아직 온전히 밝혀지지 않았다</td><td>완전히 확립된 법칙. 더 아래로 파고들 필요 없는 바닥일 뿐</td></tr>
+<tr><td>홀전자도 로렌츠 힘을 받는다</td><td>맞음. 여기서는 "패러데이가 떠미는 힘"이라고 불러도 같은 이야기</td></tr>
+</table></div>
+<div class="pn"><a href="susceptibility-contrast.html">← 자화율·혈액·대비 14–25</a><a href="review.html">정리 →</a></div>
+</section>
+<footer class="foot">MRI 물리 공부 노트</footer>
+</main>
+</body>
+</html>

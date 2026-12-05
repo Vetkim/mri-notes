@@ -11,7 +11,7 @@ const OUT = path.join(ROOT, 'docs'); // 깃허브가 올릴 때마다 자동으�
 // 탭 id → 파일명. 여기에 없는 새 탭이 생기면 "<탭id>.html"로 자동 생성된다.
 const SLUGS = {
   start: 'index', t1: 'basics', t2: 'signal', t3: 'phase-position',
-  t4: 'susceptibility-contrast', sum: 'summary', t5: 'review', t6: 'image-quality',
+  t4: 'susceptibility-contrast', sum: 'summary', t5: 'review', t6: 'image-quality', t7: 'clinical',
 };
 
 const html = fs.readFileSync(SRC, 'utf8');
